@@ -51,9 +51,11 @@ def main():
 
     # Make a 3D plot containing the corner positions and a visualization
     # of the camera axis
+    """ Remove this comment if you have completed the code until here
     fig = plt.figure()
     ax = fig.add_subplot(projection='3d')
     ax.scatter(p_W_corners[:,0], p_W_corners[:,1], p_W_corners[:,2])
+    """
 
     # Position of the camera given in the world frame
     # TODO: Your code here
